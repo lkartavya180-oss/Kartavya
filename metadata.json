@@ -1,0 +1,6 @@
+{
+  "name": "Apna Cafe",
+  "description": "The official website for Apna Cafe - a cozy pure veg restaurant and cafe in Bulandshahr, UP, featuring beautiful garden ambience, live parrots, delicious fast food, and signature Kulhad Chai.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

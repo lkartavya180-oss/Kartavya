@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-brand: "Outfit", sans-serif;
+}
+
+@layer base {
+  html, body {
+    background-color: #fdfcf7; /* Warm cream/ivory background */
+    color: #1c1917; /* Warm charcoal stone color for text */
+    scroll-behavior: smooth;
+  }
+}
